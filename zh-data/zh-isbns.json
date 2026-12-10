@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-10T03:08:24.525Z",
+    "generatedAt": "2026-12-10T22:51:41.263Z",
     "rows": 1001,
     "known": 991,
     "candidates": 0,
@@ -720,9 +720,9 @@
         "https://covers.openlibrary.org/b/isbn/9787500406778-L.jpg"
       ],
       "status": "known",
+      "cachedCover": "covers/zh/0040.jpg",
       "matchedTitle": "古兰经",
-      "matchedUrl": "https://book.douban.com/subject/1400697/",
-      "cachedCover": "covers/zh/0040.jpg"
+      "matchedUrl": "https://book.douban.com/subject/1400697/"
     },
     {
       "number": "0041",
